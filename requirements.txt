@@ -1,0 +1,8 @@
+streamlit
+tensorflow
+keras
+numpy
+Pillow
+scikit-learn
+matplotlib
+protobuf==3.20.3
